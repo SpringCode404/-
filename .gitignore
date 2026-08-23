@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# PyInstaller
+*.spec
+
+# 项目运行时生成
+save.dat
+*.log
+stderr.txt
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 测试产物
+_test_*.py
+_shot_*.png
+_shots_*.py
+_t.py
+_t1.py
+*.bak
+
+# 原始素材（118MB MP4 + 临时 MP3）—— 太大不入 git
+# 33 首切好的 MP3 在 dist/music/，那才是产出的 BGM 资源
+source/8-Bit 古典音乐混音.mp4
+source/audio_temp.mp3
