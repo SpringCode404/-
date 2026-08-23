@@ -44,3 +44,7 @@ source/audio_temp.mp3
 
 # Release 打包（手动上传到 GitHub Releases）
 小霸王经典黑白方块游戏机.zip
+
+
+# 仅手动用的发布说明（给 GitHub Release 页面）
+RELEASE_NOTES_v1.0.md
